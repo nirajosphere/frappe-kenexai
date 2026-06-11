@@ -1,0 +1,21 @@
+{
+ "app": "kenexai",
+ "bg_color": "gray",
+ "creation": "2026-04-14 17:59:16.245529",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Applications",
+ "link_to": "Applications",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-04-14 18:28:18.055639",
+ "modified_by": "Administrator",
+ "name": "Applications",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "sidebar": "Applications",
+ "standard": 1
+}

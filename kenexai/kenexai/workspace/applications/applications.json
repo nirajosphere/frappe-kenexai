@@ -1,0 +1,65 @@
+{
+ "app": "kenexai",
+ "charts": [
+  {
+   "chart_name": "Interview Status",
+   "label": "Interview Status"
+  },
+  {
+   "chart_name": "Application Funnel",
+   "label": "Application Funnel"
+  }
+ ],
+ "content": "[{\"id\":\"Dg_Sunduej\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Application Funnel\",\"col\":12}},{\"id\":\"2M1PMWyYt2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Accepted Applications\",\"col\":6}},{\"id\":\"2S1xjkCzmU\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"My Applications\",\"col\":6}},{\"id\":\"an2OuIlOZT\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Rejected Applications\",\"col\":6}},{\"id\":\"ssJN2i1UxR\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"My Interviews\",\"col\":6}},{\"id\":\"RDMSG7YuFH\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Interview\",\"col\":4}},{\"id\":\"7gghD8Trzf\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Interview Status\",\"col\":8}}]",
+ "creation": "2026-04-14 17:59:16.234329",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Applications",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-04-16 01:59:21.152852",
+ "modified_by": "Administrator",
+ "module": "Kenexai",
+ "name": "Applications",
+ "number_cards": [
+  {
+   "label": "Accepted Applications",
+   "number_card_name": "Accepted Job Applicants"
+  },
+  {
+   "label": "My Interviews",
+   "number_card_name": "My Interviews"
+  },
+  {
+   "label": "My Applications",
+   "number_card_name": "My applications"
+  },
+  {
+   "label": "Rejected Applications",
+   "number_card_name": "Rejected Job Applicants"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Interview",
+   "label": "Interview",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [
+  {
+   "role": "Job Applicant"
+  }
+ ],
+ "sequence_id": 0.0,
+ "shortcuts": [],
+ "title": "Applications",
+ "type": "Workspace"
+}

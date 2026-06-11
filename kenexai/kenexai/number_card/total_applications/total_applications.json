@@ -1,0 +1,19 @@
+{
+    "aggregate_function_based_on": "name",
+    "docstatus": 0,
+    "doctype": "Number Card",
+    "document_type": "Job Applicant",
+    "dynamic_filters_json": "[\"email_id\", \"=\", \"session_user\"]",
+    "filters_json": "[]",
+    "function": "Count",
+    "idx": 0,
+    "is_public": 1,
+    "is_standard": 1,
+    "label": "Total Applications",
+    "module": "Kenexai",
+    "name": "Total Applications",
+    "show_full_number": 0,
+    "show_percentage_stats": 0,
+    "stats_time_interval": "Daily",
+    "type": "Document Type"
+}
